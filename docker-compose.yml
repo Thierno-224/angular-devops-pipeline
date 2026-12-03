@@ -1,0 +1,8 @@
+name: olympic-tracker
+
+services:
+  frontend:
+    build: .
+    ports:
+      - "80:80"
+
