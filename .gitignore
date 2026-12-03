@@ -40,3 +40,12 @@ testem.log
 # System files
 .DS_Store
 Thumbs.db
+
+#test
+test-results
+# Generated test reports
+reports/
+test-results/
+
+# npm cache
+.npm/
